@@ -1,0 +1,13 @@
+Hello team,
+
+You can contact us at support@codealpha.tech or hr@company.com.
+For urgent issues, email me at khatherarezaie123@gmail.com.
+
+Please note:
+Some addresses written incorrectly should be ignored.
+For example: not-an-email@ or just a random word.
+
+You can also reach our technical team at:
+testuser99@domain.co.uk
+
+Thanks!
